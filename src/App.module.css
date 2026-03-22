@@ -1,0 +1,95 @@
+.header {
+  padding: 16px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  flex-shrink: 0;
+}
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.logo span { color: var(--accent); }
+
+.stats {
+  display: flex;
+  gap: 24px;
+}
+.stat { text-align: center; }
+.statValue {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.statLabel {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 2px;
+}
+
+.toolbar {
+  padding: 12px 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  flex-shrink: 0;
+}
+.addBtn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 16px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: inherit;
+  transition: opacity 0.15s;
+}
+.addBtn:hover { opacity: 0.85; }
+
+.filterLabel {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-left: auto;
+}
+.pills {
+  display: flex;
+  gap: 6px;
+}
+.pill {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 0.76rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+.pill:hover { color: var(--text); border-color: var(--accent); background: rgba(108,99,255,0.1); }
+.pill.active { color: var(--text); border-color: var(--accent); background: rgba(108,99,255,0.14); }
+.pill[data-p="1"].active { border-color: var(--p1-badge); background: rgba(231,76,60,0.12); color: var(--p1-text); }
+.pill[data-p="2"].active { border-color: var(--p2-badge); background: rgba(243,156,18,0.12); color: var(--p2-text); }
+.pill[data-p="3"].active { border-color: var(--p3-badge); background: rgba(46,204,113,0.12); color: var(--p3-text); }
+.pill[data-p="4"].active { border-color: var(--p4-badge); background: rgba(52,152,219,0.12); color: var(--p4-text); }
+
+.board {
+  display: flex;
+  gap: 18px;
+  padding: 20px 28px;
+  overflow-x: auto;
+  align-items: flex-start;
+  flex: 1;
+}

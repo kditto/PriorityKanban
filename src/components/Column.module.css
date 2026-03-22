@@ -1,0 +1,74 @@
+.column {
+  flex: 1;
+  min-width: 280px;
+  background: var(--surface);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 148px);
+}
+
+.header {
+  padding: 16px 18px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.sub {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-top: 1px;
+}
+.count {
+  margin-left: auto;
+  background: var(--surface2);
+  border-radius: 20px;
+  padding: 2px 9px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.body {
+  padding: 12px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  border-radius: 0 0 14px 14px;
+  transition: background 0.15s;
+}
+.body.dragOver {
+  background: rgba(108,99,255,0.07);
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 32px 16px;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  text-align: center;
+  border: 2px dashed var(--border);
+  border-radius: 10px;
+  min-height: 100px;
+}
+.empty svg { opacity: 0.3; }

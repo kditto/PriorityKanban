@@ -1,0 +1,81 @@
+.card {
+  background: var(--surface2);
+  border-radius: 10px;
+  border-left: 3px solid transparent;
+  padding: 12px 14px;
+  cursor: grab;
+  transition: transform 0.12s, box-shadow 0.12s;
+  user-select: none;
+}
+.card:active { cursor: grabbing; }
+.card:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(0,0,0,0.4); }
+
+.card[data-priority="1"] { border-left-color: var(--p1-border); background: var(--p1-bg); }
+.card[data-priority="2"] { border-left-color: var(--p2-border); background: var(--p2-bg); }
+.card[data-priority="3"] { border-left-color: var(--p3-border); background: var(--p3-bg); }
+.card[data-priority="4"] { border-left-color: var(--p4-border); background: var(--p4-bg); }
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.35;
+  flex: 1;
+}
+.actions {
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.15s;
+  flex-shrink: 0;
+}
+.card:hover .actions { opacity: 1; }
+
+.btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 2px 5px;
+  border-radius: 5px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  transition: background 0.12s, color 0.12s;
+}
+.btn:hover { background: rgba(255,255,255,0.1); color: var(--text); }
+.btn.delete:hover { background: rgba(231,76,60,0.2); color: var(--p1-text); }
+
+.desc {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  padding: 2px 7px;
+}
+.card[data-priority="1"] .badge { background: rgba(231,76,60,0.25); color: var(--p1-text); }
+.card[data-priority="2"] .badge { background: rgba(243,156,18,0.25); color: var(--p2-text); }
+.card[data-priority="3"] .badge { background: rgba(46,204,113,0.25); color: var(--p3-text); }
+.card[data-priority="4"] .badge { background: rgba(52,152,219,0.25); color: var(--p4-text); }
+
+.date {
+  margin-left: auto;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
